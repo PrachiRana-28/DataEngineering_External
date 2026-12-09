@@ -1,0 +1,3 @@
+Pipeline,Input Rows,Output Rows,Processing Time,Query Time
+ETL,541909,530104,1.4361,0.027261
+ELT,541909,530104,1.1217,0.017507
